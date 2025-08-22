@@ -1,31 +1,55 @@
 # RoyTopMobs Wiki
 
-RoyTopMobs is a powerful Minecraft plugin that tracks damage dealt to MythicMobs, manages rewards, and provides various display features for boss battles.
+**RoyTopMobs** is a powerful Minecraft plugin that tracks damage dealt to **MythicMobs**, manages rewards, and provides rich display features for epic boss battles.
 
-## Dependencies
-- MythicMobs (Required)
-- PlaceholderAPI (Optional, for placeholders)
-- FancyHolograms or DecentHolograms (Optional, for holograms)
+---
 
-## Features
-- Track damage dealt to specific MythicMobs
-- Customizable reward system based on damage ranking
-- Health percentage announcements
-- Spawn/Death titles and sounds
-- Discord webhook integration
-- Movement restriction for bosses
-- Respawn system with countdown
-- PlaceholderAPI support
-- Hologram support
+## 📖 Table of Contents
+- [📦 Dependencies](#-dependencies)
+- [✨ Features](#-features)
+- [⚙️ Configuration](#️-configuration)
+- [🖥️ Commands](#️-commands)
+- [🔑 Permissions](#-permissions)
+- [📊 PlaceholderAPI](#-placeholderapi)
+- [❤️ Health Announcements](#️-health-announcements)
+- [📢 Discord Integration](#-discord-integration)
+- [🚷 Movement Restriction](#-movement-restriction)
+- [🪧 Hologram Support](#-hologram-support)
+- [⏳ Respawn System](#-respawn-system)
+- [❗ Common Issues & Solutions](#-common-issues--solutions)
+- [🛠️ Support](#️-support)
 
-## Configuration
+---
+
+## 📦 Dependencies
+- **MythicMobs** (Required)  
+- **PlaceholderAPI** (Optional – placeholders)  
+- **FancyHolograms** or **DecentHolograms** (Optional – holograms)  
+
+---
+
+## ✨ Features
+- Track damage dealt to specific MythicMobs  
+- Customizable reward system based on damage rankings  
+- Health percentage announcements  
+- Titles and sounds on spawn/death  
+- Discord webhook integration  
+- Movement restriction for bosses  
+- Respawn system with countdowns  
+- **PlaceholderAPI** support  
+- **Hologram** support  
+
+---
+
+## ⚙️ Configuration
 
 ### Basic Setup
-1. Install the plugin and its dependencies
-2. Configure `tracked-mobs` in config.yml
-3. Set spawn locations using `/rtm setspawn <mobtype>`
+1. Install the plugin and required dependencies.  
+2. Configure `tracked-mobs` in **config.yml**.  
+3. Set spawn locations with:  
+   `/rtm setspawn <mobtype>`
 
-### Tracked Mobs Configuration
+### Tracked Mobs Example
 ```yaml
 tracked-mobs:
   EliteSkeleton:
@@ -37,14 +61,14 @@ tracked-mobs:
       top-1:
         - "give {player} diamond 5"
         - "eco give {player} 5000"
-Damage Threshold
+
 damage-settings:
   threshold:
     enabled: true
     default:
       minimum-damage: 1000.0
       message: "&cYou need to deal at least {damage} damage!"
-Display Settings
+
 display:
   actionbar:
     enabled: true
@@ -52,22 +76,7 @@ display:
   spawn-title:
     enabled: true
     title: "&c✦ &l{mobname} &c✦"
-Commands
-/rtm reload - Reload configuration
-/rtm toggle - Toggle damage tracking
-/rtm setspawn <mobtype> - Set spawn location
-/rtm spawn <mobtype> - Spawn a tracked mob
-/rtm info - Show plugin information
-Permissions
-roytopmobs.admin - Access to all commands
-roytopmobs.reload - Permission to reload config
-roytopmobs.toggle - Permission to toggle tracking
-roytopmobs.setspawn - Permission to set spawn points
-roytopmobs.spawn - Permission to spawn mobs
-PlaceholderAPI
-%roytopmobs_respawn_<mobtype>% - Shows respawn time
-%roytopmobs_top_<mobtype>_<position>% - Shows top damager info
-Health Announcements
+
 boss-health:
   announcements:
     enabled: true
@@ -76,49 +85,83 @@ boss-health:
       - 70
       - 50
       - 30
-Discord Integration
+
 discord:
   webhook:
     enabled: true
     url: "your-webhook-url"
     spawn-format: "{mobname} has spawned at {location}"
     death-format: "{mobname} has been defeated!"
-Movement Restriction
+
 mob-settings:
   movement-restriction:
     enabled: true
     max-distance: 7
     check-interval: 2
     teleport-back: true
-Hologram Support
+
 hologram:
-  provider: FANCY  # FANCY, DECENT, or NONE
-Respawn System
+  provider: FANCY   # Options: FANCY, DECENT, or NONE
+🖥️ Commands
+bash
+Sao chép
+Chỉnh sửa
+/rtm reload                  - Reload configuration
+/rtm toggle                  - Toggle damage tracking
+/rtm setspawn <mobtype>      - Set spawn location
+/rtm spawn <mobtype>         - Spawn a tracked mob
+/rtm info                    - Show plugin information
+🔑 Permissions
+pgsql
+Sao chép
+Chỉnh sửa
+roytopmobs.admin      - Access to all commands
+roytopmobs.reload     - Reload configuration
+roytopmobs.toggle     - Toggle tracking
+roytopmobs.setspawn   - Set spawn points
+roytopmobs.spawn      - Spawn mobs
+📊 PlaceholderAPI
+css
+Sao chép
+Chỉnh sửa
+%roytopmobs_respawn_<mobtype>%        - Shows respawn time
+%roytopmobs_top_<mobtype>_<position>% - Shows top damager info
+⏳ Respawn System
 Configurable respawn times per mob
+
 Visual countdown with holograms
-Automatic respawning at set locations
-Common Issues & Solutions
+
+Automatic respawn at configured locations
+
+❗ Common Issues & Solutions
 Mobs not spawning
 
+Check if MythicMobs is installed.
 
-Check if MythicMobs is installed
-Verify mob internal names match MythicMobs config
-Ensure spawn locations are set correctly
+Ensure internal mob names match MythicMobs config.
+
+Verify spawn locations are correctly set.
+
 Rewards not working
 
+Check console for command execution errors.
 
-Check console for command execution errors
-Verify reward commands syntax
-Ensure required economy plugins are installed
+Verify reward command syntax.
+
+Ensure required economy plugins are installed.
+
 Placeholders not working
 
+Verify PlaceholderAPI is installed.
 
-Verify PlaceholderAPI is installed
-Check if placeholders are properly formatted
-Reload PlaceholderAPI with /papi reload
-Support
-For additional support:
+Ensure placeholders are properly formatted.
 
+Reload PlaceholderAPI with /papi reload.
+
+🛠️ Support
 Create an issue on GitHub
-Join our Discord server 
+
+Join our Discord server
+
 Contact via email: thanhss119@gmail.com
+
